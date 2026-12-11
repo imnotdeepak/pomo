@@ -80,6 +80,7 @@ export function Pricing() {
 										</span>
 										<span>/month</span>
 									</div>
+									<p className="text-muted-foreground -mt-2 text-sm">Billed monthly</p>
 									<Button className="w-full" variant="outline" asChild>
 										<a href="#">Start Your Journey</a>
 									</Button>
@@ -111,6 +112,7 @@ export function Pricing() {
 										</span>
 										<span>/month</span>
 									</div>
+									<p className="text-muted-foreground -mt-2 text-sm">$18 billed yearly</p>
 									<Button className="w-full" asChild>
 										<a href="#">Get Started Now</a>
 									</Button>
